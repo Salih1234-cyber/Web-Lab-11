@@ -1,1 +1,17 @@
-{}
+
+{
+  "name": "reading-list-server",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "seed": "node --env-file=.env seed.js",
+    "seed-admin": "node --env-file=.env seed-admin.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "express": "^5.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.0"
+  }
+}
